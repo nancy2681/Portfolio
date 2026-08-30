@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nancy Bhadiyadra | React Native Mobile App Developer</title>
+    <meta name="description"
+        content="Portfolio of Nancy Bhadiyadra, a results-driven React Native Developer with 4 years of experience building high-performance cross-platform apps for iOS & Android. Profile summary, projects, and contact info.">
+    <meta name="keywords"
+        content="React Native Developer, Mobile App Developer, iOS Developer, Android Developer, TypeScript, Expo, Zustand, Redux, Freelance Mobile Developer, Performance Optimization">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Nancy Bhadiyadra | React Native Developer">
+    <meta property="og:description"
+        content="4+ years of experience engineering high-performance iOS and Android apps with optimized load times and pixel-perfect UIs.">
+    <meta property="og:url" content="https://linkedin.com/in/nancy-bhadiyadra-2b84701bb">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="dark-theme">
+
+    <!-- Glow Effect Elements -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">&lt;</span>Nancy<span class="logo-accent">.RN /&gt;</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="#about" class="nav-link active">About</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#contact" class="nav-btn">Get In Touch</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="about" class="hero-section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="badge-container">
+                        <span class="hero-badge">React Native Specialist</span>
+                        <span class="availability-badge"><span class="dot"></span> Available for Freelance</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Engineering High-Performance <span class="gradient-text">Mobile Experiences</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        I'm <strong>Nancy Bhadiyadra</strong>, a results-driven React Native Developer with around
+                        <strong>4 years of experience</strong>. I build fast, scalable, and user-friendly mobile
+                        applications for startups and businesses.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>Explore Projects</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </a>
+                        <a href="assets/Nancy_Bhadiyadra_Resume.pdf" class="btn btn-outline"
+                            download="Nancy_Bhadiyadra_Resume.pdf">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="7 10 12 15 17 10"></polyline>
+                                <line x1="12" y1="15" x2="12" y2="3"></line>
+                            </svg>
+                            <span>Download Resume</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image-wrapper">
+                    <div class="hero-image-card">
+                        <div class="hero-image-glow"></div>
+                        <img src="assets/images/nancy.png" alt="Nancy Bhadiyadra Portrait" class="hero-image">
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat-card">
+                    <span class="stat-num">4+</span>
+                    <span class="stat-label">Years Experience</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-num">99.9%</span>
+                    <span class="stat-label">Crash-Free Rate</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-num">50K+</span>
+                    <span class="stat-label">Active Users Scaled</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-num">80%+</span>
+                    <span class="stat-label">Test Coverage</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Showcase Section -->
+        <section id="projects" class="projects-section">
+            <div class="section-header">
+                <h2 class="section-title">Featured <span class="gradient-text">Apps</span></h2>
+                <p class="section-subtitle">Interact with the smartphone simulator to preview live-deployed applications
+                    and examine metrics.</p>
+            </div>
+
+            <div class="showcase-container">
+                <!-- Project Details Panel -->
+                <div class="project-details-panel">
+                    <div class="project-selector" id="projectSelector">
+                        <button class="selector-btn active" data-project="voy">
+                            <span class="proj-number">01</span>
+                            <span class="proj-name">Voy! Nightlife & Chat</span>
+                        </button>
+                        <button class="selector-btn" data-project="savage">
+                            <span class="proj-number">02</span>
+                            <span class="proj-name">Savage Beauty Commerce</span>
+                        </button>
+                        <button class="selector-btn" data-project="trackyy">
+                            <span class="proj-number">03</span>
+                            <span class="proj-name">TrackyyIO UPSC Planner</span>
+                        </button>
+                        <button class="selector-btn" data-project="football">
+                            <span class="proj-number">04</span>
+                            <span class="proj-name">Football Family Clubs</span>
+                        </button>
+
+                    </div>
+
+                    <!-- Dynamic Information Card -->
+                    <div class="project-info-card" id="projectInfoCard">
+                        <h3 class="proj-title" id="activeProjTitle">Voy! Salir, Ligar y Amigos</h3>
+                        <div class="tech-tags" id="activeProjTags">
+                            <span class="tag">React Native</span>
+                            <span class="tag">Socket.IO</span>
+                            <span class="tag">GraphQL</span>
+                            <span class="tag">Stream Chat</span>
+                        </div>
+                        <p class="proj-description" id="activeProjDesc">
+                            Multilingual social nightlife application built to connect friends and discover clubs.
+                            Features real-time crowd status indicators, interactive maps, club discovery directories,
+                            and a secure flirting module.
+                        </p>
+
+                        <div class="proj-metrics">
+                            <div class="metric-item">
+                                <span class="metric-val" id="metric1">50K+</span>
+                                <span class="metric-lbl" id="metric1Lbl">Active Users</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-val" id="metric2">35%</span>
+                                <span class="metric-lbl" id="metric2Lbl">Lag Reduced</span>
+                            </div>
+                        </div>
+
+                        <div class="proj-links" id="activeProjLinks">
+                            <a href="https://play.google.com/store/apps/details?id=com.jit.voy"
+                                class="btn btn-primary btn-sm" target="_blank" rel="noopener">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M5 12h14M12 5l7 7-7 7" />
+                                </svg>
+                                <span>Google Play Store</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive CSS Smartphone Simulator -->
+                <div class="simulator-wrapper">
+                    <div class="smartphone-frame">
+                        <div class="side-button volume-up"></div>
+                        <div class="side-button volume-down"></div>
+                        <div class="side-button power"></div>
+                        <div class="phone-screen">
+                            <div class="phone-header">
+                                <span class="phone-time">09:41</span>
+                                <div class="notch">
+                                    <div class="camera"></div>
+                                    <div class="speaker"></div>
+                                </div>
+                                <div class="status-icons">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+                                        <path
+                                            d="M12 3c-4.97 0-9 4.03-9 9 0 2.12.74 4.07 1.97 5.61L4.35 19.4c3.9-3.89 10.22-3.89 14.12 0l1.78-1.78C20.26 16.07 21 14.12 21 12c0-4.97-4.03-9-9-9zm0 15c-3.31 0-6-2.69-6-6s2.69-6 6-6 6 2.69 6 6-2.69 6-6 6z" />
+                                    </svg>
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+                                        <path
+                                            d="M17 5H3a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H3V7h14v14zM23 15V9h-2v6h2z" />
+                                    </svg>
+                                </div>
+                            </div>
+
+                            <!-- Simulator Display Viewport -->
+                            <div class="screen-viewport" id="screenViewport">
+                                <!-- Slides/Content will load here dynamically via JavaScript -->
+                            </div>
+
+                            <!-- Bottom Swipe Bar -->
+                            <div class="home-indicator"></div>
+                        </div>
+                    </div>
+
+                    <!-- Carousel Navigation -->
+                    <div class="carousel-nav" id="carouselNav">
+                        <button class="nav-dot active" data-index="0" aria-label="Slide 1"></button>
+                        <button class="nav-dot" data-index="1" aria-label="Slide 2"></button>
+                        <button class="nav-dot" data-index="2" aria-label="Slide 3"></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="section-header">
+                <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+                <p class="section-subtitle">A matrix of my toolset, libraries, and design patterns, refined over 4 years
+                    of professional experience.</p>
+            </div>
+
+            <div class="skills-container">
+                <!-- Skill Category 1 -->
+                <div class="skill-category-card">
+                    <div class="category-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+                            <line x1="8" y1="21" x2="16" y2="21" />
+                            <line x1="12" y1="17" x2="12" y2="21" />
+                        </svg>
+                    </div>
+                    <h3>Languages & Web Core</h3>
+                    <div class="skill-list">
+                        <div class="skill-tag">TypeScript</div>
+                        <div class="skill-tag">JavaScript (ES6+)</div>
+                        <div class="skill-tag">HTML5</div>
+                        <div class="skill-tag">CSS3</div>
+                        <div class="skill-tag">ReactJS</div>
+                        <div class="skill-tag">Next.js</div>
+                    </div>
+                </div>
+
+                <!-- Skill Category 2 -->
+                <div class="skill-category-card">
+                    <div class="category-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="5" y="2" width="14" height="20" rx="2" ry="2" />
+                            <line x1="12" y1="18" x2="12.01" y2="18" />
+                        </svg>
+                    </div>
+                    <h3>Mobile Ecosystem</h3>
+                    <div class="skill-list">
+                        <div class="skill-tag featured">React Native CLI</div>
+                        <div class="skill-tag featured">Expo</div>
+                        <div class="skill-tag">iOS (Xcode)</div>
+                        <div class="skill-tag">Android (Android Studio)</div>
+                        <div class="skill-tag">Branch.io Deep Linking</div>
+                        <div class="skill-tag">Push Notifications</div>
+                        <div class="skill-tag">App / Play Store Deploy</div>
+                    </div>
+                </div>
+
+                <!-- Skill Category 3 -->
+                <div class="skill-category-card">
+                    <div class="category-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                        </svg>
+                    </div>
+                    <h3>State & Data Layers</h3>
+                    <div class="skill-list">
+                        <div class="skill-tag">Redux Toolkit</div>
+                        <div class="skill-tag">Zustand</div>
+                        <div class="skill-tag">GraphQL</div>
+                        <div class="skill-tag">RESTful APIs</div>
+                        <div class="skill-tag">Socket.IO (Real-Time)</div>
+                        <div class="skill-tag">Firebase Firestore/Auth</div>
+                        <div class="skill-tag">AsyncStorage & Offline Cache</div>
+                    </div>
+                </div>
+
+                <!-- Skill Category 4 -->
+                <div class="skill-category-card">
+                    <div class="category-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                            <polyline points="22 4 12 14.01 9 11.01" />
+                        </svg>
+                    </div>
+                    <h3>QA & Profiling</h3>
+                    <div class="skill-list">
+                        <div class="skill-tag">Jest (Unit Testing)</div>
+                        <div class="skill-tag">Detox (E2E Testing)</div>
+                        <div class="skill-tag">React Native Debugger</div>
+                        <div class="skill-tag">Xcode Instruments</div>
+                        <div class="skill-tag">Android Studio Profiler</div>
+                        <div class="skill-tag">Sentry Crash Logs</div>
+                        <div class="skill-tag">Mixpanel & Analytics</div>
+                    </div>
+                </div>
+
+                <!-- Skill Category 5 -->
+                <div class="skill-category-card">
+                    <div class="category-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+                        </svg>
+                    </div>
+                    <h3>AI & Dev Accelerator</h3>
+                    <div class="skill-list">
+                        <div class="skill-tag">Claude AI / Agentic coding</div>
+                        <div class="skill-tag">Cursor IDE</div>
+                        <div class="skill-tag">Windsurf</div>
+                        <div class="skill-tag">GitHub Copilot</div>
+                        <div class="skill-tag">ChatGPT</div>
+                        <div class="skill-tag">Git / GitHub Actions</div>
+                    </div>
+                </div>
+
+                <!-- Skill Category 6 -->
+                <div class="skill-category-card">
+                    <div class="category-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                            <circle cx="9" cy="7" r="4" />
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                        </svg>
+                    </div>
+                    <h3>Methodology</h3>
+                    <div class="skill-list">
+                        <div class="skill-tag">Agile/Scrum</div>
+                        <div class="skill-tag">Sprint Planning</div>
+                        <div class="skill-tag">Weekly Code Reviews</div>
+                        <div class="skill-tag">Intern Mentorship</div>
+                        <div class="skill-tag">Cross-functional Collaboration</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Freelance Services Section -->
+        <section id="services" class="services-section">
+            <div class="section-header">
+                <h2 class="section-title">Freelance <span class="gradient-text">Services</span></h2>
+                <p class="section-subtitle">Leverage my expertise to build high-quality mobile applications for your
+                    business.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                            <path d="M12 18h.01"></path>
+                            <path d="M9 7l-2 2 2 2"></path>
+                            <path d="M15 7l2 2-2 2"></path>
+                        </svg>
+                    </div>
+                    <h3>Full-Cycle React Native Development</h3>
+                    <p>Turn your mockups or business ideas into functional, pixel-perfect, native-quality apps. Includes
+                        offline architecture, database synchronization, API integrations, and stores deployment.</p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                        </svg>
+                    </div>
+                    <h3>Performance Tuning & Auditing</h3>
+                    <p>Is your mobile app lagging or crashing? I diagnose bottlenecks, memory leaks, and perform lazy
+                        loading, memoization, and FlatList rendering tuning to achieve ultra-fast, responsive load
+                        times.</p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="3" width="7" height="9" rx="1"></rect>
+                            <rect x="14" y="3" width="7" height="5" rx="1"></rect>
+                            <rect x="14" y="12" width="7" height="9" rx="1"></rect>
+                            <rect x="3" y="16" width="7" height="5" rx="1"></rect>
+                        </svg>
+                    </div>
+                    <h3>Reusable UI Component Libraries</h3>
+                    <p>Engineered standard reusable component systems tailored to brand guidelines. This accelerates
+                        future screen building, cutting development cycles significantly while maintaining absolute
+                        styling consistency.</p>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="18" cy="5" r="3"></circle>
+                            <circle cx="6" cy="12" r="3"></circle>
+                            <circle cx="18" cy="19" r="3"></circle>
+                            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                        </svg>
+                    </div>
+                    <h3>Real-Time & Integration Layer</h3>
+                    <p>Experienced in integrating complex features such as real-time messaging (Socket.IO, Stream Chat
+                        SDK), secure token rotations, deep linking (Branch.io), push notifications, and analytics
+                        trackers.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Professional Timeline Section -->
+        <section id="experience" class="experience-section">
+            <div class="section-header">
+                <h2 class="section-title">Work <span class="gradient-text">Experience</span></h2>
+                <p class="section-subtitle">A timeline of my professional roles in the IT industry.</p>
+            </div>
+
+            <div class="timeline">
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Aug 2024 - May 2026</div>
+                    <div class="timeline-content">
+                        <h3>Software Engineer</h3>
+                        <h4>IndiaNIC Infotech Limited</h4>
+                        <p class="timeline-desc">
+                            Built and maintained cross-platform React Native apps using TypeScript, reducing
+                            post-release bugs by ~30%. Engineered component libraries, optimized rendering performance
+                            for maximum fluidity, integrated Socket.IO and Stream Chat SDK serving 50K+ active users,
+                            and configured automated CI/CD pipelines.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Jul 2022 - Jul 2024</div>
+                    <div class="timeline-content">
+                        <h3>Junior React Native Developer</h3>
+                        <h4>Trentium Solution Pvt. Ltd.</h4>
+                        <p class="timeline-desc">
+                            Developed and shipped React Native applications utilizing offline-first architectures.
+                            Integrated JWT, Firebase Auth, and AsyncStorage. Mentored 4 intern developers, reduced pull
+                            request reworks by 25%, and secured 80%+ unit/integration test coverage using Jest and
+                            Detox.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Jun 2020 - Jul 2020</div>
+                    <div class="timeline-content">
+                        <h3>React Developer Intern</h3>
+                        <h4>Infolabz Services Pvt. Ltd.</h4>
+                        <p class="timeline-desc">
+                            Focused on ReactJS, JavaScript (ES6+), and RESTful API integrations, delivering web project
+                            features independently during internship.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Get In Touch Form Section -->
+        <section id="contact" class="contact-section">
+            <div class="section-header">
+                <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+                <p class="section-subtitle">Interested in collaborating on a freelance project? Let's discuss your
+                    application requirements.</p>
+            </div>
+
+            <div class="contact-container">
+                <!-- Contact info cards -->
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p class="contact-intro">Reach out to me directly through any of these networks, or drop a message
+                        using the form. I typically respond within 24 hours.</p>
+
+                    <div class="info-list">
+                        <a href="mailto:bhadiyadranancy@gmail.com" class="info-item">
+                            <div class="info-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                    <polyline points="22,6 12,13 2,6" />
+                                </svg>
+                            </div>
+                            <span>bhadiyadranancy@gmail.com</span>
+                        </a>
+                        <a href="tel:+919328813030" class="info-item">
+                            <div class="info-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                                </svg>
+                            </div>
+                            <span>+91 9328813030</span>
+                        </a>
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                    <circle cx="12" cy="10" r="3" />
+                                </svg>
+                            </div>
+                            <span>Ahmedabad, Gujarat, India</span>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://linkedin.com/in/nancy-bhadiyadra-2b84701bb" target="_blank" rel="noopener"
+                            aria-label="LinkedIn Profile">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                </path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </a>
+                        <a href="https://github.com/nancy2681" target="_blank" rel="noopener"
+                            aria-label="GitHub Profile">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                </path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="form-wrapper">
+                    <form id="contactForm" novalidate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" placeholder="John Doe" required>
+                                <span class="error-msg" id="nameError">Name is required</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                                <span class="error-msg" id="emailError">Please enter a valid email</span>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="Project Consultation" required>
+                            <span class="error-msg" id="subjectError">Subject is required</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5"
+                                placeholder="Tell me about your mobile app project..." required></textarea>
+                            <span class="error-msg" id="messageError">Message is required</span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
+                            <span>Send Message</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <line x1="22" y1="2" x2="11" y2="13" />
+                                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                            </svg>
+                        </button>
+
+                        <!-- Success Popup Indicator -->
+                        <div class="form-success" id="formSuccess">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            <span>Message sent successfully! I will reach out soon.</span>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <p>&copy; 2026 Nancy Bhadiyadra. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTopBtn" class="scroll-to-top" aria-label="Scroll to top">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
