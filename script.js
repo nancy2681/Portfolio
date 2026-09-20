@@ -202,6 +202,69 @@ document.addEventListener('DOMContentLoaded', () => {
                     </div>`
                 }
             ]
+        },
+        planora: {
+            title: "Planora: AI-Powered Project Management SaaS",
+            device: "web",
+            webUrl: "planora-6iln.vercel.app",
+            deviceBadge: "SaaS Web App",
+            tags: ["React 19", "TypeScript", "Node.js", "Express.js", "MongoDB", "Google Gemini AI", "Recharts", "Cloudinary", "Vercel"],
+            description: "A full-stack, type-safe project management SaaS featuring real-time Kanban workflows, interactive productivity analytics (Recharts), Cloudinary asset storage, and Google Gemini AI integration for smart task generation and workload estimation. Engineered with a serverless Node/Express backend, MongoDB Atlas connection pooling, JWT security, and Nodemailer transactional alerts.",
+            metrics: {
+                val1: "Full-Stack", lbl1: "React 19 & Node/Express",
+                val2: "Gemini AI", lbl2: "Smart Workflows & Kanban"
+            },
+            links: [
+                {
+                    label: "Live Frontend",
+                    url: "https://planora-6iln.vercel.app",
+                    primary: true,
+                    icon: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>`
+                },
+                {
+                    label: "Live Backend API",
+                    url: "https://planora-psi-jade.vercel.app",
+                    primary: false,
+                    icon: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>`
+                }
+            ],
+            slides: [
+                {
+                    type: 'image',
+                    src: 'assets/images/planora_1.png',
+                    caption: 'Real-Time Kanban & Alerts',
+                    fit: 'contain',
+                    bg: '#080c14'
+                },
+                {
+                    type: 'image',
+                    src: 'assets/images/planora_2.png',
+                    caption: 'Google Gemini AI Subtask Generator',
+                    fit: 'cover',
+                    position: 'center center'
+                },
+                {
+                    type: 'image',
+                    src: 'assets/images/planora_3.png',
+                    caption: 'Task Insights & Subtask Breakdown',
+                    fit: 'cover',
+                    position: 'center center'
+                },
+                {
+                    type: 'image',
+                    src: 'assets/images/planora_4.png',
+                    caption: 'Cloudinary Attachments & Comments',
+                    fit: 'cover',
+                    position: 'center center'
+                },
+                {
+                    type: 'image',
+                    src: 'assets/images/planora_5.png',
+                    caption: 'Secure Authentication & Workspaces',
+                    fit: 'cover',
+                    position: 'center center'
+                }
+            ]
         }
     };
 
@@ -222,12 +285,27 @@ document.addEventListener('DOMContentLoaded', () => {
     const metric2 = document.getElementById('metric2');
     const metric2Lbl = document.getElementById('metric2Lbl');
     const activeProjLinks = document.getElementById('activeProjLinks');
+    const deviceFrame = document.getElementById('deviceFrame');
+    const showcaseContainer = document.querySelector('.showcase-container');
+    const browserUrlText = document.getElementById('browserUrlText');
+    const browserBadge = document.getElementById('browserBadge');
 
     // --- 3. Simulator Rendering Logic ---
     function renderProjectScreens(projKey) {
         const project = projects[projKey];
         currentProjectKey = projKey;
         currentSlideIndex = 0;
+
+        // Switch between Web and Mobile Simulator frame
+        if (project.device === 'web') {
+            if (deviceFrame) deviceFrame.classList.add('web-frame');
+            if (showcaseContainer) showcaseContainer.classList.add('web-mode');
+            if (browserUrlText && project.webUrl) browserUrlText.textContent = project.webUrl;
+            if (browserBadge && project.deviceBadge) browserBadge.textContent = project.deviceBadge;
+        } else {
+            if (deviceFrame) deviceFrame.classList.remove('web-frame');
+            if (showcaseContainer) showcaseContainer.classList.remove('web-mode');
+        }
 
         // 1. Update text panel
         activeProjTitle.textContent = project.title;
@@ -247,7 +325,14 @@ document.addEventListener('DOMContentLoaded', () => {
         });
 
         // Update links
-        if (project.link) {
+        if (project.links && Array.isArray(project.links)) {
+            activeProjLinks.innerHTML = project.links.map(l => `
+                <a href="${l.url}" class="btn ${l.primary ? 'btn-primary' : 'btn-outline'} btn-sm" target="_blank" rel="noopener">
+                    ${l.icon || `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>`}
+                    <span>${l.label}</span>
+                </a>
+            `).join('');
+        } else if (project.link) {
             activeProjLinks.innerHTML = `
                 <a href="${project.link}" class="btn btn-primary btn-sm" target="_blank" rel="noopener">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
@@ -273,6 +358,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 img.className = 'sim-image';
                 img.src = slide.src;
                 img.alt = `${project.title} screen ${index + 1}`;
+                if (slide.fit) img.style.objectFit = slide.fit;
+                if (slide.position) img.style.objectPosition = slide.position;
+                if (slide.bg) slideDiv.style.background = slide.bg;
+
                 // Fallback for image loading error
                 img.onerror = () => {
                     img.style.display = 'none';
@@ -284,6 +373,13 @@ document.addEventListener('DOMContentLoaded', () => {
                     slideDiv.appendChild(fallback);
                 };
                 slideDiv.appendChild(img);
+
+                if (slide.caption) {
+                    const caption = document.createElement('div');
+                    caption.className = 'sim-slide-caption';
+                    caption.textContent = slide.caption;
+                    slideDiv.appendChild(caption);
+                }
             } else if (slide.type === 'html') {
                 slideDiv.innerHTML = slide.html;
             }
